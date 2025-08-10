@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="imagens/icon.webp" type="image/x-icon">
+    <title>Super Mario Brothers</title>
+
+     <audio class="fale-conosco-audio">
+        <source src="./imagens/assets_power-up.mp3" type="audio/mp3">
+    </audio>
+    <audio class="enviar-form">
+        <source src="./imagens/assets_message_block.mp3" type="audio/mp3">
+    </audio>
+
+</head>
+<body>
+
+    <header class="topo">
+        <nav class="links">
+            <a href="#" class="servicos"><img src="./imagens/cabeca do mario.webp" alt="cabeça do mario bros"></a>
+            <a href="#" class="servicos">home</a>
+            <a href="#" class="servicos">nossos serviços</a>
+            <a href="#" class="servicos">fale conosco</a>
+        </nav>
+    </header>
+
+    <div>
+        <video src="./imagens/video.mp4" autoplay muted loop></video>
+        <div class="mascara-video"></div>
+    </div>
+    
+    <section class="conteudo">
+        <div class="caixa">
+            <img src="./imagens/logo.png" alt="logo mario" class="logo">
+            <p class="texto">Encanadores Mario & Luigi - Resolvendo Seus Problemas com estilo!
+                <br>Você já se encontrou em uma situação de emergência com encanamento? Vazamentos inesperados, canos
+                entupidos
+                ou torneiras que não param de pingar? Não se preocupe, porque estamos aqui para salvar o dia! Apresentamos a
+                vocês os encanadores mais famosos do Reino dos Cogumelos - Mario e Luigi!
+            </p>
+            <button class="botao" onclick="cliqueiBotao()">entre em contato</button>
+        </div>
+
+        <img src="./imagens/mario.png" alt="mario" class="mario">
+    </section>
+
+    <form class="formulario" form action="https://formsubmit.co/isidorohenrique97@gmail.com" method="POST">
+        <legend>fale conosco</legend>
+
+        <input type="text" placeholder="Seu Nome" name="nome" required>
+        <input type="tel" placeholder="Seu Telefone" name="telefone" required>
+        <textarea rows="4" placeholder="Digite seu problema aqui!" name="info" required></textarea>
+
+        <button class="form-button" type="submit">enviar informações</button>
+    </form>
+
+    <div class="mascara-form" onclick="sumirFormulario()"></div>
+
+
+    <script src="index.js"></script>
+    
+</body>
+</html>
